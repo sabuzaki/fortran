@@ -1,0 +1,1 @@
+/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/bin/nvfortran CMakeFiles/hello_world.dir/hello_world.f90.o -o hello_world 
